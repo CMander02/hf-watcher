@@ -1,0 +1,2 @@
+[console_scripts]
+hf-watcher = hf_watcher.cli:app

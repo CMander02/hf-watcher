@@ -1,0 +1,18 @@
+[project]
+name = "hf-watcher"
+version = "0.1.0"
+description = "Monitor HuggingFace organizations for new model releases"
+requires-python = ">=3.10"
+dependencies = [
+    "typer>=0.12",
+    "httpx>=0.27",
+    "rich>=13.0",
+    "orjson>=3.0",
+]
+
+[project.scripts]
+hf-watcher = "hf_watcher.cli:app"
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"

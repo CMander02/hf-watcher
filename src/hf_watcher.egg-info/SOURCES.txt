@@ -1,0 +1,11 @@
+pyproject.toml
+src/hf_watcher/__init__.py
+src/hf_watcher/cli.py
+src/hf_watcher/config.py
+src/hf_watcher/watcher.py
+src/hf_watcher.egg-info/PKG-INFO
+src/hf_watcher.egg-info/SOURCES.txt
+src/hf_watcher.egg-info/dependency_links.txt
+src/hf_watcher.egg-info/entry_points.txt
+src/hf_watcher.egg-info/requires.txt
+src/hf_watcher.egg-info/top_level.txt
